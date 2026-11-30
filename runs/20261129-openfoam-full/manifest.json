@@ -1,0 +1,79 @@
+{
+  "run_id": "20261129-openfoam-full",
+  "status": "verified",
+  "workdir": "${VOREEN_CHECKOUT}",
+  "source": {
+    "case": "${OPENFOAM_CASE}",
+    "time_s": 56.5,
+    "field": "cell U; magnitude in m/s",
+    "partitions": 1200,
+    "files": 7200,
+    "source_cells": 111099005,
+    "source_bytes": 27111705889,
+    "staged_inventory": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/staged-inputs.json"
+  },
+  "grid": {
+    "size": [
+      176,
+      200,
+      71
+    ],
+    "spacing_m": [
+      12.5,
+      3,
+      12.5
+    ],
+    "first_center_m": [
+      6.25,
+      -298.5,
+      2506.25
+    ]
+  },
+  "prepare": {
+    "stage_command": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/stage.command.txt",
+    "command": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/prepare.command.txt",
+    "code_sha256": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/code-sha256.txt",
+    "stage_time": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/stage.time",
+    "prepare_time": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/prepare.time",
+    "prepare_log": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/prepare.log",
+    "independent_index_and_coverage_check": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/decoded-verification.json",
+    "dataset": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/dataset",
+    "dataset_sha256": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/verified-tree.sha256"
+  },
+  "gpu_render": {
+    "image": [
+      640,
+      480
+    ],
+    "direction": [
+      1,
+      -1,
+      1
+    ],
+    "level": 3,
+    "step_m": 1.5,
+    "transfer_keys": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-reference.Hw3r0V/workspace/tf-physical.tsv",
+    "opacity_reference_step_m": 8.021498386,
+    "opacity_stop": 0.95,
+    "ram_pages_and_slots_tight": [
+      8,
+      4
+    ],
+    "ram_pages_and_slots_fit": [
+      128,
+      256
+    ],
+    "bricks_per_page": 2,
+    "loops": [
+      129,
+      4
+    ],
+    "tight_log": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/render-tight.log",
+    "fit_log": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/render-fit.log",
+    "image_sha256_record": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/render.sha256",
+    "result_image": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/velocity-56.5-tight.png",
+    "result_ppm": "${BENCHMARK_ARTIFACTS}/wsl/cfd-full-staged.SLQYgl/velocity-56.5-tight.ppm",
+    "images_byte_equal": true
+  },
+  "render_command_template": "cfd-render-gpu render DATASET OUT.ppm 640 480 PAGES SLOTS -1 1 -1 1 --gpu --step 1.5 --opacity-reference-step 8.021498386 --opacity-stop 0.95 --transfer TF --page-bricks 2"
+}

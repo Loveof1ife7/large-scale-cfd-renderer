@@ -1,0 +1,38 @@
+{
+  "run_id": "20261129-100gb",
+  "status": "verified",
+  "workdir": "${VOREEN_CHECKOUT}",
+  "code_sha256": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/final/warm/render.sha256",
+  "dataset": "${BENCHMARK_ARTIFACTS}/wsl/cfd-scale.qaQOMe/dataset",
+  "dataset_manifest": "${BENCHMARK_ARTIFACTS}/wsl/cfd-scale.qaQOMe/manifest.json",
+  "dataset_verification": "${BENCHMARK_ARTIFACTS}/wsl/cfd-scale.qaQOMe/verify.json",
+  "generator": "${BENCHMARK_ARTIFACTS}/wsl/cfd-scale.qaQOMe/tile_tree.py",
+  "gpu": "RTX 3060 12 GiB; NVIDIA 610.60; CUDA 13.2.86",
+  "settings": {
+    "image": [
+      512,
+      384
+    ],
+    "direction": [
+      1,
+      -1,
+      1
+    ],
+    "level": 8,
+    "step_m": 3,
+    "opacity_reference_step_m": 8.021498386,
+    "opacity_stop": 0.95,
+    "transfer_keys": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-reference.Hw3r0V/workspace/tf-physical.tsv",
+    "slots": 128,
+    "ram_pages": 128,
+    "bricks_per_page": 2
+  },
+  "command_template": "cfd-render-gpu render DATASET OUTPUT.ppm 512 384 128 128 -1 1 -1 1 --gpu --step 3 --opacity-reference-step 8.021498386 --opacity-stop 0.95 --transfer TF --request-order ORDER --page-bricks 2",
+  "cache_setup": "POSIX_FADV_DONTNEED applied to this bricks.bin before each run",
+  "repetitions_per_order": 1,
+  "notes": [
+    "This scale fixture spatially repeats the same real CFD sub-volume 512 times; the original case has a separate run.",
+    "Other processes, including local evaluation and staging of CFD partitions, ran on this host. Physical read bytes are Linux process-level readings."
+  ],
+  "metrics": "metrics.json"
+}

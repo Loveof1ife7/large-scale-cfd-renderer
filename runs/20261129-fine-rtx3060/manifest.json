@@ -1,0 +1,46 @@
+{
+  "run_id": "20261129-fine-rtx3060",
+  "status": "verified",
+  "workdir": "${VOREEN_CHECKOUT}",
+  "render_source_and_executable_sha256": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-reference.Hw3r0V/workspace/fine-direct-rtx3060.MNMjOH/render.sha256",
+  "native_config": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-reference.Hw3r0V/workspace/benchmark_config-true768.json",
+  "native_runner": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-reference.Hw3r0V/workspace/run_reference_true768.py",
+  "extracted_runner": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-reference.Hw3r0V/workspace/fine-direct-rtx3060.MNMjOH/run-direct.sh",
+  "extracted_inputs_sha256": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/fine-inputs.sha256",
+  "original_raw_grid": "${BENCHMARK_ARTIFACTS}/wsl/cfd-render-benchmark/fine-data/stats.json",
+  "transfer_keys": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-reference.Hw3r0V/workspace/tf-physical.tsv",
+  "extracted_dataset": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/fine-tree",
+  "gpu": "RTX 3060 12 GiB; NVIDIA 610.60",
+  "versions": {
+    "native": "Windows Voreen 5.3.0 e91dac4a97b2af524b39e7ee8e9852c62f23c6d3",
+    "extracted": "WSL CUDA 13.2.86 release"
+  },
+  "settings": {
+    "direction": [
+      1,
+      -1,
+      1
+    ],
+    "image": [
+      1024,
+      768
+    ],
+    "level": 5,
+    "sampling_step_m": 0.7621376139,
+    "opacity_reference_step_m": 8.021498386,
+    "opacity_stop": 0.95,
+    "filter": "nearest",
+    "cuda_request_order": "direct",
+    "cuda_ram_page_budget_mib": 32,
+    "cuda_bricks_per_page": 2,
+    "cache": "warm OS, fresh process caches"
+  },
+  "metrics": "metrics-direct.json",
+  "original_native_and_page_grouped_metrics": "metrics.json",
+  "notes": [
+    "Native ray interval is derived from log arrivals. CUDA starts after allocating explicit backend buffers.",
+    "The comparison uses the original native results and CUDA direct-request repeats on the same host in a later session. The nine direct CUDA images are byte-identical to the prior page-grouped images.",
+    "Native stores one uint16 channel; extraction stores uint16 speed and coverage. Native process page-cache budget is its release default.",
+    "The decoded native and extracted images use a common background convention. The actual rays and speed encoding can differ slightly."
+  ]
+}

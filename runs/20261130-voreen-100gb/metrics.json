@@ -1,0 +1,83 @@
+{
+  "stock_voreen": {
+    "status": "incomplete",
+    "exit_code": -1073741571,
+    "windows_exit_status_hex": "0xC00000FD",
+    "native_process_wall_s": 299.4951315,
+    "first_pass_to_frame_finished_s": null,
+    "launch_to_frame_finished_s": null,
+    "refinement_s": null,
+    "processing_calls": 1462,
+    "gpu_render_passes": 1461,
+    "gpu_refinement_passes": 1457,
+    "uploaded_bricks": 279818,
+    "brick_payload_upload_bytes": 18338152448,
+    "windows_logical_process_read_bytes": 24277924275,
+    "peak_working_set_bytes": 1519685632,
+    "logged_pass_seconds": 293.215,
+    "logged_brick_buffer_update_seconds": 281.633,
+    "logged_brick_staging_seconds_including_page_access_and_copy": 256.559,
+    "logged_brick_gpu_upload_seconds": 15.837,
+    "image_sha256": null,
+    "binary_sha256": "273416a66a0017fc7d0b35bd5bb8c5bdfdf64062186625ab048d589926ecf60d",
+    "user_settings_restored": true,
+    "raw_result": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-scale-20261130/native-runner/full-stock-16m/result.json",
+    "run_log": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-scale-20261130/native-runner/full-stock-16m/run.log",
+    "process_counter_log": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-scale-20261130/native-runner/full-stock-16m/monitor.log",
+    "pass_timing_audit": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-scale-20261130/native-runner/full-stock-16m/pass-timings.json",
+    "windows_exit_status_name": "STATUS_STACK_OVERFLOW"
+  },
+  "voreen_stack_reservation_retry": {
+    "status": "completed",
+    "exit_code": 0,
+    "windows_exit_status_hex": "0x00000000",
+    "native_process_wall_s": 709.4317052,
+    "first_pass_to_frame_finished_s": 701.9952859300101,
+    "launch_to_frame_finished_s": 706.784663116996,
+    "refinement_s": 686.2012995749974,
+    "processing_calls": 3441,
+    "gpu_render_passes": 3440,
+    "gpu_refinement_passes": 3436,
+    "uploaded_bricks": 657630,
+    "brick_payload_upload_bytes": 43098439680,
+    "windows_logical_process_read_bytes": 54577465102,
+    "peak_working_set_bytes": 1562161152,
+    "logged_pass_seconds": 698.293,
+    "logged_brick_buffer_update_seconds": 668.466,
+    "logged_brick_staging_seconds_including_page_access_and_copy": 608.552,
+    "logged_brick_gpu_upload_seconds": 39.456,
+    "image_sha256": "939ed40ad16d7be41f4cf4a78978b9a4f69ba1af349617a4fda1fd7a928f0f0f",
+    "binary_sha256": "e6e68ff93e53a3a6e5b27bcb6bc940ce05a0350e8e6f7f27aa690e8463930300",
+    "user_settings_restored": true,
+    "raw_result": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-scale-20261130/native-runner/full-stack64-16m/result.json",
+    "run_log": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-scale-20261130/native-runner/full-stack64-16m/run.log",
+    "process_counter_log": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-scale-20261130/native-runner/full-stack64-16m/monitor.log",
+    "pass_timing_audit": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-scale-20261130/native-runner/full-stack64-16m/pass-timings.json",
+    "image": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-scale-20261130/native-runner/full-stack64-16m/output.png"
+  },
+  "cfd_render_reference": {
+    "direct": {
+      "render_with_output_s": 339.262,
+      "pipeline_s": 338.985,
+      "gpu_passes": 5376,
+      "uploaded_bricks": 685421,
+      "brick_payload_upload_bytes": 89839501312
+    }
+  },
+  "timing_ratios": {
+    "voreen_loop_over_cfd_render_direct_pipeline": 2.0708741859669604,
+    "voreen_process_wall_over_cfd_render_direct_with_output": 2.0911027618772513
+  },
+  "image_comparison": {
+    "width": 512,
+    "height": 384,
+    "full_frame_psnr_db": 46.142075228580595,
+    "foreground_union_psnr_db_at_rgb8_threshold_5": 38.866845757631,
+    "foreground_iou_at_rgb8_threshold_5": 0.9859565229340149,
+    "best_relative_pixel_translation_xy": [
+      0,
+      0
+    ],
+    "full_comparison": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-scale-20261130/native-runner/full-stack64-16m/cross-engine-image-metrics-direct.json"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "run_id": "20261129-preview",
+  "status": "verified",
+  "workdir": "${VOREEN_CHECKOUT}",
+  "source_revision": "bf30d9ce04111c3bc96654916fa2eacebf1145b3 plus working tree",
+  "data": {
+    "time_s": 56.5,
+    "grid": [
+      176,
+      100,
+      51
+    ],
+    "stats": "${BENCHMARK_ARTIFACTS}/wsl/openfoam-U56.5/raw-preview/stats.json",
+    "speed": "${BENCHMARK_ARTIFACTS}/wsl/openfoam-U56.5/raw-preview/speed.raw",
+    "mask": "${BENCHMARK_ARTIFACTS}/wsl/openfoam-U56.5/raw-preview/coverage.raw"
+  },
+  "settings": {
+    "gpu": "NVIDIA GeForce RTX 3060",
+    "image": [
+      320,
+      220
+    ],
+    "direction": [
+      1,
+      -1,
+      1
+    ],
+    "step_m": 1.5,
+    "level": 3,
+    "transfer": "built-in",
+    "bricks_per_page": 8,
+    "tight_cache": {
+      "ram_pages": 1,
+      "slots": 2
+    },
+    "relaxed_cache": {
+      "ram_pages": 8,
+      "slots": 80
+    }
+  },
+  "evidence": {
+    "render_counters": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/smoke.log",
+    "quantization_command": "pvpython-headless check_quantization.py preview-tree speed.raw coverage.raw",
+    "quantization_script": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/check_quantization.py",
+    "quantization_metrics": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/preview-quantization.json",
+    "dense_ppm": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/dense.ppm",
+    "streamed_ppm": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/gpu.ppm",
+    "fit_ppm": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/gpu-fit.ppm",
+    "resampling_overlap_diagnostic": "${BENCHMARK_ARTIFACTS}/wsl/cfd-prepare-check.w08lQ3/probe-diff.log"
+  },
+  "checks": {
+    "gpu_cache_outputs_byte_equal": true,
+    "max_rgb8_error_vs_dense": 1,
+    "changed_channels_vs_dense": 14
+  },
+  "notes": "This is the initial renderer check, before the later page-width and custom transfer-function refinements.",
+  "reproduction_command": "cfd-render render preview-tree gpu.ppm 320 220 1 2 --gpu --page-bricks 8"
+}

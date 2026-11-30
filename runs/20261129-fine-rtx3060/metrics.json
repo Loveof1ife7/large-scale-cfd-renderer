@@ -1,0 +1,1589 @@
+{
+  "summary": [
+    {
+      "slot_budget_mib": 256,
+      "native_ray_loop_ms_median": 216.135994999604,
+      "cuda_pipeline_ms_median": 98.8878,
+      "native_process_ms_median": 3482.754649000526,
+      "cuda_render_ms_median": 328.94,
+      "native_rounds_median": 7,
+      "cuda_rounds_median": 7,
+      "native_uploaded_bytes_median": 100270080,
+      "cuda_uploaded_bytes_median": 170655744
+    },
+    {
+      "slot_budget_mib": 32,
+      "native_ray_loop_ms_median": 244.6727970000211,
+      "cuda_pipeline_ms_median": 113.959,
+      "native_process_ms_median": 3488.0392489994847,
+      "cuda_render_ms_median": 327.602,
+      "native_rounds_median": 16,
+      "cuda_rounds_median": 15,
+      "native_uploaded_bytes_median": 112984064,
+      "cuda_uploaded_bytes_median": 197918720
+    },
+    {
+      "slot_budget_mib": 16,
+      "native_ray_loop_ms_median": 273.74410400079796,
+      "cuda_pipeline_ms_median": 136.522,
+      "native_process_ms_median": 3500.0884540004336,
+      "cuda_render_ms_median": 342.903,
+      "native_rounds_median": 19,
+      "cuda_rounds_median": 21,
+      "native_uploaded_bytes_median": 129630208,
+      "cuda_uploaded_bytes_median": 258473984
+    }
+  ],
+  "cuda_trials": [
+    {
+      "backend": "cuda",
+      "level": 5,
+      "step": 0.762138,
+      "page_bricks": 2,
+      "rounds": 7,
+      "unfinished_rays": 0,
+      "brick_requests": 1302,
+      "brick_loads": 1302,
+      "page_reads": 915,
+      "page_rereads": 173,
+      "page_cache_hits": 12,
+      "page_bytes_read": 239861760,
+      "max_page_end_offset": 200015872,
+      "process_storage_read_bytes": 3698532,
+      "ram_page_peak_bytes": 33554432,
+      "peak_rss_kib": 172140,
+      "brick_bytes_copied": 170655744,
+      "upload_bytes": 170655744,
+      "upload_batches": 165,
+      "map_upload_bytes": 15624,
+      "gpu_buffer_bytes": 235195876,
+      "trace_ms": 12.7994,
+      "gpu_kernel_ms": 10.2265,
+      "upload_ms": 14.1823,
+      "page_read_ms": 63.885,
+      "pipeline_ms": 98.8878,
+      "render_ms": 366.021,
+      "slot_budget_mib": 256,
+      "repetition": 1,
+      "log": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/final/warm/fine-256mib-r1.log",
+      "image_sha256": "c94b791bebbe9ceecbd119537f55cf1175ce397e1ceceba672537ab4b77ea095"
+    },
+    {
+      "backend": "cuda",
+      "level": 5,
+      "step": 0.762138,
+      "page_bricks": 2,
+      "rounds": 7,
+      "unfinished_rays": 0,
+      "brick_requests": 1302,
+      "brick_loads": 1302,
+      "page_reads": 915,
+      "page_rereads": 173,
+      "page_cache_hits": 12,
+      "page_bytes_read": 239861760,
+      "max_page_end_offset": 200015872,
+      "process_storage_read_bytes": 3698532,
+      "ram_page_peak_bytes": 33554432,
+      "peak_rss_kib": 172260,
+      "brick_bytes_copied": 170655744,
+      "upload_bytes": 170655744,
+      "upload_batches": 165,
+      "map_upload_bytes": 15624,
+      "gpu_buffer_bytes": 235195876,
+      "trace_ms": 11.8292,
+      "gpu_kernel_ms": 9.70512,
+      "upload_ms": 15.594,
+      "page_read_ms": 68.7566,
+      "pipeline_ms": 104.748,
+      "render_ms": 328.94,
+      "slot_budget_mib": 256,
+      "repetition": 2,
+      "log": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/final/warm/fine-256mib-r2.log",
+      "image_sha256": "c94b791bebbe9ceecbd119537f55cf1175ce397e1ceceba672537ab4b77ea095"
+    },
+    {
+      "backend": "cuda",
+      "level": 5,
+      "step": 0.762138,
+      "page_bricks": 2,
+      "rounds": 7,
+      "unfinished_rays": 0,
+      "brick_requests": 1302,
+      "brick_loads": 1302,
+      "page_reads": 915,
+      "page_rereads": 173,
+      "page_cache_hits": 12,
+      "page_bytes_read": 239861760,
+      "max_page_end_offset": 200015872,
+      "process_storage_read_bytes": 3702628,
+      "ram_page_peak_bytes": 33554432,
+      "peak_rss_kib": 172120,
+      "brick_bytes_copied": 170655744,
+      "upload_bytes": 170655744,
+      "upload_batches": 165,
+      "map_upload_bytes": 15624,
+      "gpu_buffer_bytes": 235195876,
+      "trace_ms": 12.882,
+      "gpu_kernel_ms": 10.4602,
+      "upload_ms": 13.9332,
+      "page_read_ms": 60.9852,
+      "pipeline_ms": 95.49,
+      "render_ms": 318.669,
+      "slot_budget_mib": 256,
+      "repetition": 3,
+      "log": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/final/warm/fine-256mib-r3.log",
+      "image_sha256": "c94b791bebbe9ceecbd119537f55cf1175ce397e1ceceba672537ab4b77ea095"
+    },
+    {
+      "backend": "cuda",
+      "level": 5,
+      "step": 0.762138,
+      "page_bricks": 2,
+      "rounds": 15,
+      "unfinished_rays": 0,
+      "brick_requests": 1756,
+      "brick_loads": 1510,
+      "page_reads": 1074,
+      "page_rereads": 332,
+      "page_cache_hits": 68,
+      "page_bytes_read": 281542656,
+      "max_page_end_offset": 200015872,
+      "process_storage_read_bytes": 3698532,
+      "ram_page_peak_bytes": 33554432,
+      "peak_rss_kib": 172360,
+      "brick_bytes_copied": 197918720,
+      "upload_bytes": 197918720,
+      "upload_batches": 195,
+      "map_upload_bytes": 18120,
+      "gpu_buffer_bytes": 68194860,
+      "trace_ms": 15.7276,
+      "gpu_kernel_ms": 11.6997,
+      "upload_ms": 16.6601,
+      "page_read_ms": 69.684,
+      "pipeline_ms": 112.281,
+      "render_ms": 327.602,
+      "slot_budget_mib": 32,
+      "repetition": 1,
+      "log": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/final/warm/fine-32mib-r1.log",
+      "image_sha256": "c94b791bebbe9ceecbd119537f55cf1175ce397e1ceceba672537ab4b77ea095"
+    },
+    {
+      "backend": "cuda",
+      "level": 5,
+      "step": 0.762138,
+      "page_bricks": 2,
+      "rounds": 15,
+      "unfinished_rays": 0,
+      "brick_requests": 1756,
+      "brick_loads": 1510,
+      "page_reads": 1074,
+      "page_rereads": 332,
+      "page_cache_hits": 68,
+      "page_bytes_read": 281542656,
+      "max_page_end_offset": 200015872,
+      "process_storage_read_bytes": 3698532,
+      "ram_page_peak_bytes": 33554432,
+      "peak_rss_kib": 172400,
+      "brick_bytes_copied": 197918720,
+      "upload_bytes": 197918720,
+      "upload_batches": 195,
+      "map_upload_bytes": 18120,
+      "gpu_buffer_bytes": 68194860,
+      "trace_ms": 16.1663,
+      "gpu_kernel_ms": 11.984,
+      "upload_ms": 16.542,
+      "page_read_ms": 71.7637,
+      "pipeline_ms": 113.959,
+      "render_ms": 312.654,
+      "slot_budget_mib": 32,
+      "repetition": 2,
+      "log": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/final/warm/fine-32mib-r2.log",
+      "image_sha256": "c94b791bebbe9ceecbd119537f55cf1175ce397e1ceceba672537ab4b77ea095"
+    },
+    {
+      "backend": "cuda",
+      "level": 5,
+      "step": 0.762138,
+      "page_bricks": 2,
+      "rounds": 15,
+      "unfinished_rays": 0,
+      "brick_requests": 1756,
+      "brick_loads": 1510,
+      "page_reads": 1074,
+      "page_rereads": 332,
+      "page_cache_hits": 68,
+      "page_bytes_read": 281542656,
+      "max_page_end_offset": 200015872,
+      "process_storage_read_bytes": 3698532,
+      "ram_page_peak_bytes": 33554432,
+      "peak_rss_kib": 172252,
+      "brick_bytes_copied": 197918720,
+      "upload_bytes": 197918720,
+      "upload_batches": 195,
+      "map_upload_bytes": 18120,
+      "gpu_buffer_bytes": 68194860,
+      "trace_ms": 16.2747,
+      "gpu_kernel_ms": 11.8088,
+      "upload_ms": 16.9021,
+      "page_read_ms": 71.5922,
+      "pipeline_ms": 114.881,
+      "render_ms": 328.652,
+      "slot_budget_mib": 32,
+      "repetition": 3,
+      "log": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/final/warm/fine-32mib-r3.log",
+      "image_sha256": "c94b791bebbe9ceecbd119537f55cf1175ce397e1ceceba672537ab4b77ea095"
+    },
+    {
+      "backend": "cuda",
+      "level": 5,
+      "step": 0.762138,
+      "page_bricks": 2,
+      "rounds": 21,
+      "unfinished_rays": 0,
+      "brick_requests": 3411,
+      "brick_loads": 1972,
+      "page_reads": 1180,
+      "page_rereads": 438,
+      "page_cache_hits": 377,
+      "page_bytes_read": 309329920,
+      "max_page_end_offset": 200015872,
+      "process_storage_read_bytes": 3698532,
+      "ram_page_peak_bytes": 33554432,
+      "peak_rss_kib": 172340,
+      "brick_bytes_copied": 258473984,
+      "upload_bytes": 258473984,
+      "upload_batches": 251,
+      "map_upload_bytes": 23664,
+      "gpu_buffer_bytes": 51416108,
+      "trace_ms": 20.6294,
+      "gpu_kernel_ms": 13.9997,
+      "upload_ms": 20.0426,
+      "page_read_ms": 75.3099,
+      "pipeline_ms": 132.51,
+      "render_ms": 342.474,
+      "slot_budget_mib": 16,
+      "repetition": 1,
+      "log": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/final/warm/fine-16mib-r1.log",
+      "image_sha256": "c94b791bebbe9ceecbd119537f55cf1175ce397e1ceceba672537ab4b77ea095"
+    },
+    {
+      "backend": "cuda",
+      "level": 5,
+      "step": 0.762138,
+      "page_bricks": 2,
+      "rounds": 21,
+      "unfinished_rays": 0,
+      "brick_requests": 3411,
+      "brick_loads": 1972,
+      "page_reads": 1180,
+      "page_rereads": 438,
+      "page_cache_hits": 377,
+      "page_bytes_read": 309329920,
+      "max_page_end_offset": 200015872,
+      "process_storage_read_bytes": 3698532,
+      "ram_page_peak_bytes": 33554432,
+      "peak_rss_kib": 172516,
+      "brick_bytes_copied": 258473984,
+      "upload_bytes": 258473984,
+      "upload_batches": 251,
+      "map_upload_bytes": 23664,
+      "gpu_buffer_bytes": 51416108,
+      "trace_ms": 25.1784,
+      "gpu_kernel_ms": 15.2525,
+      "upload_ms": 25.7228,
+      "page_read_ms": 93.2623,
+      "pipeline_ms": 165.468,
+      "render_ms": 376.474,
+      "slot_budget_mib": 16,
+      "repetition": 2,
+      "log": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/final/warm/fine-16mib-r2.log",
+      "image_sha256": "c94b791bebbe9ceecbd119537f55cf1175ce397e1ceceba672537ab4b77ea095"
+    },
+    {
+      "backend": "cuda",
+      "level": 5,
+      "step": 0.762138,
+      "page_bricks": 2,
+      "rounds": 21,
+      "unfinished_rays": 0,
+      "brick_requests": 3411,
+      "brick_loads": 1972,
+      "page_reads": 1180,
+      "page_rereads": 438,
+      "page_cache_hits": 377,
+      "page_bytes_read": 309329920,
+      "max_page_end_offset": 200015872,
+      "process_storage_read_bytes": 3698532,
+      "ram_page_peak_bytes": 33554432,
+      "peak_rss_kib": 172432,
+      "brick_bytes_copied": 258473984,
+      "upload_bytes": 258473984,
+      "upload_batches": 251,
+      "map_upload_bytes": 23664,
+      "gpu_buffer_bytes": 51416108,
+      "trace_ms": 20.8294,
+      "gpu_kernel_ms": 14.4707,
+      "upload_ms": 21.0285,
+      "page_read_ms": 77.4283,
+      "pipeline_ms": 136.522,
+      "render_ms": 342.903,
+      "slot_budget_mib": 16,
+      "repetition": 3,
+      "log": "${BENCHMARK_ARTIFACTS}/wsl/cfd-extraction.ne8g9F/final/warm/fine-16mib-r3.log",
+      "image_sha256": "c94b791bebbe9ceecbd119537f55cf1175ce397e1ceceba672537ab4b77ea095"
+    }
+  ],
+  "native_trials": [
+    {
+      "budget_mib": 256,
+      "repeat": 1,
+      "success": true,
+      "exit_code": 0,
+      "complete_frame_logged": true,
+      "elapsed_process_s": 3.482754649000526,
+      "first_line_s": 0.33078500400006305,
+      "first_ray_s": 2.14502143000027,
+      "frame_finished_s": 2.360217133000333,
+      "ray_elapsed_s": 0.21519570300006308,
+      "rounds": 7,
+      "pass_types": [
+        "First full-frame",
+        "Full-frame",
+        "Full-frame",
+        "First full-frame",
+        "Full-frame",
+        "First refinement"
+      ],
+      "brick_uploads": [
+        512,
+        512,
+        494,
+        12
+      ],
+      "sum_bricks_uploaded": 1530,
+      "sum_uploaded_bytes": 100270080,
+      "max_resident_bricks": 1530,
+      "reported_frame_ms": [
+        47,
+        94,
+        31,
+        16,
+        16,
+        15
+      ],
+      "reported_brick_update_ms": [
+        78,
+        16,
+        16,
+        0
+      ],
+      "image_size": 1351210,
+      "image_sha256": "07651aa99d22671689c53791bec362eb33912a0d1caefbfd25666749909b26e1"
+    },
+    {
+      "budget_mib": 32,
+      "repeat": 1,
+      "success": true,
+      "exit_code": 0,
+      "complete_frame_logged": true,
+      "elapsed_process_s": 3.4880392489994847,
+      "first_line_s": 0.33903570499933267,
+      "first_ray_s": 2.2137443309993614,
+      "frame_finished_s": 2.4626160349998827,
+      "ray_elapsed_s": 0.24887170400052128,
+      "rounds": 16,
+      "pass_types": [
+        "First full-frame",
+        "Full-frame",
+        "Full-frame",
+        "First full-frame",
+        "First refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement"
+      ],
+      "brick_uploads": [
+        512,
+        95,
+        284,
+        271,
+        212,
+        174,
+        102,
+        43,
+        18,
+        6,
+        5,
+        2
+      ],
+      "sum_bricks_uploaded": 1724,
+      "sum_uploaded_bytes": 112984064,
+      "max_resident_bricks": 512,
+      "reported_frame_ms": [
+        31,
+        94,
+        16,
+        0,
+        0,
+        31,
+        16,
+        15,
+        0,
+        16,
+        0,
+        16,
+        0,
+        0,
+        0
+      ],
+      "reported_brick_update_ms": [
+        79,
+        0,
+        15,
+        16,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "image_size": 1351210,
+      "image_sha256": "07651aa99d22671689c53791bec362eb33912a0d1caefbfd25666749909b26e1"
+    },
+    {
+      "budget_mib": 16,
+      "repeat": 1,
+      "success": true,
+      "exit_code": 0,
+      "complete_frame_logged": true,
+      "elapsed_process_s": 3.6476099520004936,
+      "first_line_s": 0.4976393070000995,
+      "first_ray_s": 2.404881233999731,
+      "frame_finished_s": 2.678625338000529,
+      "ray_elapsed_s": 0.27374410400079796,
+      "rounds": 19,
+      "pass_types": [
+        "First full-frame",
+        "Full-frame",
+        "Full-frame",
+        "First full-frame",
+        "First refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement"
+      ],
+      "brick_uploads": [
+        256,
+        95,
+        211,
+        211,
+        211,
+        211,
+        211,
+        152,
+        136,
+        106,
+        83,
+        52,
+        28,
+        14,
+        1
+      ],
+      "sum_bricks_uploaded": 1978,
+      "sum_uploaded_bytes": 129630208,
+      "max_resident_bricks": 256,
+      "reported_frame_ms": [
+        47,
+        78,
+        16,
+        0,
+        0,
+        16,
+        15,
+        16,
+        15,
+        16,
+        16,
+        0,
+        15,
+        0,
+        16,
+        0,
+        16,
+        0
+      ],
+      "reported_brick_update_ms": [
+        63,
+        0,
+        16,
+        15,
+        16,
+        15,
+        16,
+        16,
+        0,
+        15,
+        0,
+        16,
+        0,
+        0,
+        0
+      ],
+      "image_size": 1351210,
+      "image_sha256": "07651aa99d22671689c53791bec362eb33912a0d1caefbfd25666749909b26e1"
+    },
+    {
+      "budget_mib": 256,
+      "repeat": 2,
+      "success": true,
+      "exit_code": 0,
+      "complete_frame_logged": true,
+      "elapsed_process_s": 3.5037339500004236,
+      "first_line_s": 0.35245920500074135,
+      "first_ray_s": 2.182500131000779,
+      "frame_finished_s": 2.405152134000673,
+      "ray_elapsed_s": 0.22265200299989374,
+      "rounds": 7,
+      "pass_types": [
+        "First full-frame",
+        "Full-frame",
+        "Full-frame",
+        "First full-frame",
+        "Full-frame",
+        "First refinement"
+      ],
+      "brick_uploads": [
+        512,
+        512,
+        494,
+        12
+      ],
+      "sum_bricks_uploaded": 1530,
+      "sum_uploaded_bytes": 100270080,
+      "max_resident_bricks": 1530,
+      "reported_frame_ms": [
+        31,
+        94,
+        31,
+        31,
+        16,
+        0
+      ],
+      "reported_brick_update_ms": [
+        78,
+        15,
+        16,
+        0
+      ],
+      "image_size": 1351210,
+      "image_sha256": "07651aa99d22671689c53791bec362eb33912a0d1caefbfd25666749909b26e1"
+    },
+    {
+      "budget_mib": 32,
+      "repeat": 2,
+      "success": true,
+      "exit_code": 0,
+      "complete_frame_logged": true,
+      "elapsed_process_s": 3.475451588999931,
+      "first_line_s": 0.32379190400024527,
+      "first_ray_s": 2.097850025000298,
+      "frame_finished_s": 2.340331819000312,
+      "ray_elapsed_s": 0.2424817940000139,
+      "rounds": 16,
+      "pass_types": [
+        "First full-frame",
+        "Full-frame",
+        "Full-frame",
+        "First full-frame",
+        "First refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement"
+      ],
+      "brick_uploads": [
+        512,
+        95,
+        284,
+        271,
+        212,
+        174,
+        102,
+        43,
+        18,
+        6,
+        5,
+        2
+      ],
+      "sum_bricks_uploaded": 1724,
+      "sum_uploaded_bytes": 112984064,
+      "max_resident_bricks": 512,
+      "reported_frame_ms": [
+        47,
+        78,
+        16,
+        15,
+        0,
+        16,
+        16,
+        15,
+        16,
+        0,
+        16,
+        0,
+        0,
+        0,
+        15
+      ],
+      "reported_brick_update_ms": [
+        78,
+        16,
+        16,
+        16,
+        15,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15
+      ],
+      "image_size": 1351210,
+      "image_sha256": "07651aa99d22671689c53791bec362eb33912a0d1caefbfd25666749909b26e1"
+    },
+    {
+      "budget_mib": 16,
+      "repeat": 2,
+      "success": true,
+      "exit_code": 0,
+      "complete_frame_logged": true,
+      "elapsed_process_s": 3.4954982079998445,
+      "first_line_s": 0.34830289099954825,
+      "first_ray_s": 2.1038994439995804,
+      "frame_finished_s": 2.3728703369997675,
+      "ray_elapsed_s": 0.26897089300018706,
+      "rounds": 19,
+      "pass_types": [
+        "First full-frame",
+        "Full-frame",
+        "Full-frame",
+        "First full-frame",
+        "First refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement"
+      ],
+      "brick_uploads": [
+        256,
+        95,
+        211,
+        211,
+        211,
+        211,
+        211,
+        152,
+        136,
+        106,
+        83,
+        52,
+        28,
+        14,
+        1
+      ],
+      "sum_bricks_uploaded": 1978,
+      "sum_uploaded_bytes": 129630208,
+      "max_resident_bricks": 256,
+      "reported_frame_ms": [
+        32,
+        93,
+        0,
+        16,
+        0,
+        16,
+        15,
+        16,
+        16,
+        0,
+        15,
+        16,
+        0,
+        15,
+        0,
+        16,
+        0,
+        0
+      ],
+      "reported_brick_update_ms": [
+        78,
+        0,
+        16,
+        15,
+        16,
+        0,
+        0,
+        15,
+        0,
+        0,
+        15,
+        0,
+        0,
+        0,
+        0
+      ],
+      "image_size": 1351210,
+      "image_sha256": "07651aa99d22671689c53791bec362eb33912a0d1caefbfd25666749909b26e1"
+    },
+    {
+      "budget_mib": 256,
+      "repeat": 3,
+      "success": true,
+      "exit_code": 0,
+      "complete_frame_logged": true,
+      "elapsed_process_s": 3.470504814999913,
+      "first_line_s": 0.3253762909998841,
+      "first_ray_s": 2.151365042999714,
+      "frame_finished_s": 2.367501037999318,
+      "ray_elapsed_s": 0.216135994999604,
+      "rounds": 7,
+      "pass_types": [
+        "First full-frame",
+        "Full-frame",
+        "Full-frame",
+        "First full-frame",
+        "Full-frame",
+        "First refinement"
+      ],
+      "brick_uploads": [
+        512,
+        512,
+        494,
+        12
+      ],
+      "sum_bricks_uploaded": 1530,
+      "sum_uploaded_bytes": 100270080,
+      "max_resident_bricks": 1530,
+      "reported_frame_ms": [
+        31,
+        94,
+        31,
+        31,
+        16,
+        15
+      ],
+      "reported_brick_update_ms": [
+        94,
+        31,
+        31,
+        0
+      ],
+      "image_size": 1351210,
+      "image_sha256": "07651aa99d22671689c53791bec362eb33912a0d1caefbfd25666749909b26e1"
+    },
+    {
+      "budget_mib": 32,
+      "repeat": 3,
+      "success": true,
+      "exit_code": 0,
+      "complete_frame_logged": true,
+      "elapsed_process_s": 3.4972871540003325,
+      "first_line_s": 0.34559169500062126,
+      "first_ray_s": 2.1140737720006655,
+      "frame_finished_s": 2.3587465690006866,
+      "ray_elapsed_s": 0.2446727970000211,
+      "rounds": 16,
+      "pass_types": [
+        "First full-frame",
+        "Full-frame",
+        "Full-frame",
+        "First full-frame",
+        "First refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement"
+      ],
+      "brick_uploads": [
+        512,
+        95,
+        284,
+        271,
+        212,
+        174,
+        102,
+        43,
+        18,
+        6,
+        5,
+        2
+      ],
+      "sum_bricks_uploaded": 1724,
+      "sum_uploaded_bytes": 112984064,
+      "max_resident_bricks": 512,
+      "reported_frame_ms": [
+        32,
+        93,
+        16,
+        0,
+        16,
+        15,
+        16,
+        0,
+        0,
+        16,
+        0,
+        16,
+        0,
+        0,
+        0
+      ],
+      "reported_brick_update_ms": [
+        78,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "image_size": 1351210,
+      "image_sha256": "07651aa99d22671689c53791bec362eb33912a0d1caefbfd25666749909b26e1"
+    },
+    {
+      "budget_mib": 16,
+      "repeat": 3,
+      "success": true,
+      "exit_code": 0,
+      "complete_frame_logged": true,
+      "elapsed_process_s": 3.5000884540004336,
+      "first_line_s": 0.3428983950007023,
+      "first_ray_s": 2.25094277000062,
+      "frame_finished_s": 2.530867767000018,
+      "ray_elapsed_s": 0.279924996999398,
+      "rounds": 19,
+      "pass_types": [
+        "First full-frame",
+        "Full-frame",
+        "Full-frame",
+        "First full-frame",
+        "First refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement",
+        "Iterative Refinement"
+      ],
+      "brick_uploads": [
+        256,
+        95,
+        211,
+        211,
+        211,
+        211,
+        211,
+        152,
+        136,
+        106,
+        83,
+        52,
+        28,
+        14,
+        1
+      ],
+      "sum_bricks_uploaded": 1978,
+      "sum_uploaded_bytes": 129630208,
+      "max_resident_bricks": 256,
+      "reported_frame_ms": [
+        31,
+        94,
+        16,
+        0,
+        0,
+        15,
+        16,
+        16,
+        15,
+        16,
+        0,
+        16,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reported_brick_update_ms": [
+        79,
+        0,
+        15,
+        16,
+        16,
+        15,
+        0,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "image_size": 1351210,
+      "image_sha256": "07651aa99d22671689c53791bec362eb33912a0d1caefbfd25666749909b26e1"
+    }
+  ],
+  "cross_engine_image": {
+    "width": 1024,
+    "height": 768,
+    "native": {
+      "path": "${BENCHMARK_ARTIFACTS}/windows/cfd-voreen-reference.Hw3r0V/workspace/native-composited.ppm",
+      "sha256": "bc172397e65cbfd43efeaea762378ae851a9c64a135a0a886dd30da6f28cddb4"
+    },
+    "extracted": {
+      "path": ".cache/cfd-extraction.ne8g9F/lut-pagebricks-8-slots-2048-page-1.ppm",
+      "sha256": "c94b791bebbe9ceecbd119537f55cf1175ce397e1ceceba672537ab4b77ea095"
+    },
+    "full_frame": {
+      "units": "8-bit pixel values",
+      "channels": [
+        "R",
+        "G",
+        "B"
+      ],
+      "per_channel_mae": [
+        0.5443229675292969,
+        0.6217473347981771,
+        0.4651476542154948
+      ],
+      "per_channel_rmse": [
+        1.353154826551323,
+        1.4059886548238891,
+        1.0435556196479554
+      ],
+      "per_channel_psnr_db": [
+        45.50385378951361,
+        45.171167282730735,
+        47.760491585930644
+      ],
+      "global_mae": 0.5437393188476562,
+      "global_rmse": 1.2776071922949634,
+      "global_psnr_db": 46.00285664868136
+    },
+    "support": {
+      "0": {
+        "native": {
+          "area": 243670,
+          "bbox_xyxy": [
+            101,
+            35,
+            921,
+            751
+          ],
+          "centroid_xy": [
+            512.2843394755201,
+            413.9620224073542
+          ]
+        },
+        "extracted": {
+          "area": 244257,
+          "bbox_xyxy": [
+            101,
+            35,
+            922,
+            752
+          ],
+          "centroid_xy": [
+            512.8126604355249,
+            414.2324068501619
+          ]
+        },
+        "overlap": 242263,
+        "union": 245664,
+        "intersection_over_union": 0.9861558877165559,
+        "error_on_union": {
+          "units": "8-bit pixel values",
+          "channels": [
+            "R",
+            "G",
+            "B"
+          ],
+          "per_channel_mae": [
+            1.7425141656897225,
+            1.9903689592288654,
+            1.4890541552689853
+          ],
+          "per_channel_rmse": [
+            2.421069852393366,
+            2.5156003424062816,
+            1.8671337532486836
+          ],
+          "per_channel_psnr_db": [
+            40.45065721206791,
+            40.11797070528503,
+            42.70729500848495
+          ],
+          "global_mae": 1.7406457600625245,
+          "global_rmse": 2.2858997328115067,
+          "global_psnr_db": 40.94966007123566
+        },
+        "error_on_overlap": {
+          "units": "8-bit pixel values",
+          "channels": [
+            "R",
+            "G",
+            "B"
+          ],
+          "per_channel_mae": [
+            1.7539492204752687,
+            1.9975439914473114,
+            1.4908838741367851
+          ],
+          "per_channel_rmse": [
+            2.4316931542966564,
+            2.5235078169075065,
+            1.8697202142777127
+          ],
+          "per_channel_psnr_db": [
+            40.41262816544203,
+            40.09071052152287,
+            42.69527114090324
+          ],
+          "global_mae": 1.747459028686455,
+          "global_rmse": 2.293256562062286,
+          "global_psnr_db": 40.921750710723714
+        }
+      },
+      "2": {
+        "native": {
+          "area": 238472,
+          "bbox_xyxy": [
+            101,
+            36,
+            921,
+            750
+          ],
+          "centroid_xy": [
+            510.66244255090743,
+            417.69531014123254
+          ]
+        },
+        "extracted": {
+          "area": 238609,
+          "bbox_xyxy": [
+            101,
+            36,
+            921,
+            751
+          ],
+          "centroid_xy": [
+            510.8641417549212,
+            418.0575124995285
+          ]
+        },
+        "overlap": 237628,
+        "union": 239453,
+        "intersection_over_union": 0.9923784625792953,
+        "error_on_union": {
+          "units": "8-bit pixel values",
+          "channels": [
+            "R",
+            "G",
+            "B"
+          ],
+          "per_channel_mae": [
+            1.7744275494564696,
+            2.0227476790852483,
+            1.5098411796887072
+          ],
+          "per_channel_rmse": [
+            2.4491760173497523,
+            2.542938092522024,
+            1.8849884950463136
+          ],
+          "per_channel_psnr_db": [
+            40.35040364635031,
+            40.02408785937916,
+            42.624629531669385
+          ],
+          "global_mae": 1.7690054694101418,
+          "global_rmse": 2.3107126557852027,
+          "global_psnr_db": 40.85588474899485
+        },
+        "error_on_overlap": {
+          "units": "8-bit pixel values",
+          "channels": [
+            "R",
+            "G",
+            "B"
+          ],
+          "per_channel_mae": [
+            1.7742016934031344,
+            2.02096975103944,
+            1.507217162960594
+          ],
+          "per_channel_rmse": [
+            2.448324652035367,
+            2.5404010743310734,
+            1.8805579555320817
+          ],
+          "per_channel_psnr_db": [
+            40.35342349902053,
+            40.032757854090384,
+            42.64506916534344
+          ],
+          "global_mae": 1.7674628691343894,
+          "global_rmse": 2.3082770951759364,
+          "global_psnr_db": 40.86504476612419
+        }
+      },
+      "5": {
+        "native": {
+          "area": 234552,
+          "bbox_xyxy": [
+            102,
+            38,
+            920,
+            749
+          ],
+          "centroid_xy": [
+            509.96504826221906,
+            418.98704764828267
+          ]
+        },
+        "extracted": {
+          "area": 234720,
+          "bbox_xyxy": [
+            102,
+            38,
+            920,
+            750
+          ],
+          "centroid_xy": [
+            509.9767893660532,
+            419.332114860259
+          ]
+        },
+        "overlap": 233998,
+        "union": 235274,
+        "intersection_over_union": 0.9945765362938531,
+        "error_on_union": {
+          "units": "8-bit pixel values",
+          "channels": [
+            "R",
+            "G",
+            "B"
+          ],
+          "per_channel_mae": [
+            1.792076472538402,
+            2.0391755995137584,
+            1.5194921665802426
+          ],
+          "per_channel_rmse": [
+            2.465397622059103,
+            2.5580428507681128,
+            1.8940601833548303
+          ],
+          "per_channel_psnr_db": [
+            40.29306415353393,
+            39.97264730390095,
+            42.58292811867459
+          ],
+          "global_mae": 1.7835814128774676,
+          "global_rmse": 2.32445209597091,
+          "global_psnr_db": 40.80439160169445
+        },
+        "error_on_overlap": {
+          "units": "8-bit pixel values",
+          "channels": [
+            "R",
+            "G",
+            "B"
+          ],
+          "per_channel_mae": [
+            1.7900879494696535,
+            2.0368721100180345,
+            1.516850571372405
+          ],
+          "per_channel_rmse": [
+            2.4609993045657914,
+            2.552812286748167,
+            1.887934167636252
+          ],
+          "per_channel_psnr_db": [
+            40.308573789099135,
+            39.99042597946949,
+            42.61106668158618
+          ],
+          "global_mae": 1.7812702102866975,
+          "global_rmse": 2.319314810439648,
+          "global_psnr_db": 40.82360958324543
+        }
+      },
+      "10": {
+        "native": {
+          "area": 228975,
+          "bbox_xyxy": [
+            103,
+            39,
+            918,
+            747
+          ],
+          "centroid_xy": [
+            509.4693001419369,
+            419.91415656731084
+          ]
+        },
+        "extracted": {
+          "area": 229152,
+          "bbox_xyxy": [
+            103,
+            39,
+            918,
+            747
+          ],
+          "centroid_xy": [
+            509.25958752269236,
+            420.0722751710655
+          ]
+        },
+        "overlap": 228614,
+        "union": 229513,
+        "intersection_over_union": 0.9960830105484221,
+        "error_on_union": {
+          "units": "8-bit pixel values",
+          "channels": [
+            "R",
+            "G",
+            "B"
+          ],
+          "per_channel_mae": [
+            1.817966738267549,
+            2.065599769947672,
+            1.537037117723179
+          ],
+          "per_channel_rmse": [
+            2.4859769312252613,
+            2.578256308744911,
+            1.9071551043468333
+          ],
+          "per_channel_psnr_db": [
+            40.22086172343591,
+            39.90428182668311,
+            42.52308331647717
+          ],
+          "global_mae": 1.8068678753128,
+          "global_rmse": 2.34269983055187,
+          "global_psnr_db": 40.736470685960676
+        },
+        "error_on_overlap": {
+          "units": "8-bit pixel values",
+          "channels": [
+            "R",
+            "G",
+            "B"
+          ],
+          "per_channel_mae": [
+            1.8173908859474923,
+            2.064029324538305,
+            1.5348228892368796
+          ],
+          "per_channel_rmse": [
+            2.4838856194786256,
+            2.57457383945922,
+            1.901890848231376
+          ],
+          "per_channel_psnr_db": [
+            40.22817174616467,
+            39.91669656822762,
+            42.54709183584219
+          ],
+          "global_mae": 1.8054143665742255,
+          "global_rmse": 2.339181268739611,
+          "global_psnr_db": 40.7495260560957
+        }
+      },
+      "20": {
+        "native": {
+          "area": 215668,
+          "bbox_xyxy": [
+            107,
+            88,
+            914,
+            742
+          ],
+          "centroid_xy": [
+            510.2062104716509,
+            421.2804449431534
+          ]
+        },
+        "extracted": {
+          "area": 216798,
+          "bbox_xyxy": [
+            106,
+            79,
+            914,
+            742
+          ],
+          "centroid_xy": [
+            508.6666666666667,
+            420.9348195094051
+          ]
+        },
+        "overlap": 214918,
+        "union": 217548,
+        "intersection_over_union": 0.9879107139573795,
+        "error_on_union": {
+          "units": "8-bit pixel values",
+          "channels": [
+            "R",
+            "G",
+            "B"
+          ],
+          "per_channel_mae": [
+            1.8707365730781254,
+            2.1166547152812254,
+            1.568559582253112
+          ],
+          "per_channel_rmse": [
+            2.5307557121537254,
+            2.6174280219429917,
+            1.929416936301246
+          ],
+          "per_channel_psnr_db": [
+            40.06579909337585,
+            39.77330865631507,
+            42.42228188038331
+          ],
+          "global_mae": 1.8519836235374876,
+          "global_rmse": 2.3789566087353786,
+          "global_psnr_db": 40.60307319381563
+        },
+        "error_on_overlap": {
+          "units": "8-bit pixel values",
+          "channels": [
+            "R",
+            "G",
+            "B"
+          ],
+          "per_channel_mae": [
+            1.8663815967019979,
+            2.1071199248085315,
+            1.559743716208042
+          ],
+          "per_channel_rmse": [
+            2.5283427667296845,
+            2.607937534680626,
+            1.9206266929812392
+          ],
+          "per_channel_psnr_db": [
+            40.07408459298912,
+            39.80485990941704,
+            42.46194440028645
+          ],
+          "global_mae": 1.844415079239524,
+          "global_rmse": 2.372246630282669,
+          "global_psnr_db": 40.62760684061206
+        }
+      }
+    },
+    "registration": {
+      "target": "Voreen release",
+      "source": "extracted",
+      "best_translation_xy": [
+        0,
+        -1
+      ],
+      "score": "mean absolute weighted brightness difference on fixed strided foreground",
+      "no_shift": 1.863980829851184,
+      "best": 1.786443442562862
+    },
+    "photometric_diagnostic": {
+      "sign": "extracted minus native",
+      "mask": "overlap at background threshold 5/255",
+      "native_mean": [
+        46.15427482286174,
+        69.58026136975529,
+        73.92048649988462
+      ],
+      "extracted_mean": [
+        47.29804955597911,
+        70.36786639202045,
+        73.82569936495183
+      ],
+      "signed_bias": [
+        1.143774733117377,
+        0.7876050222651476,
+        -0.0947871349327772
+      ],
+      "rmse_after_subtracting_color_channel_bias": [
+        2.179058727284692,
+        2.4282769406052354,
+        1.8855531868339388
+      ],
+      "estimated_native_transfer_example": [
+        {
+          "speed": 9.349,
+          "pointwise_code": [
+            92.427999989136,
+            158.54799994257596,
+            181.77199993326397,
+            7.467999973615982
+          ],
+          "rgba8_texture_code": [
+            91.39661538461539,
+            156.1729230769231,
+            179.56953846153849,
+            6.189846153846162
+          ]
+        },
+        {
+          "speed": 9.4,
+          "pointwise_code": [
+            91.00000002333333,
+            151.00000002,
+            172.99999995666667,
+            3.999999996666666
+          ],
+          "rgba8_texture_code": [
+            91.0,
+            151.7846153846154,
+            172.96153846153848,
+            3.7846153846153925
+          ]
+        },
+        {
+          "speed": 9.4593,
+          "pointwise_code": [
+            92.38366669461223,
+            152.18600002395337,
+            170.43033328143443,
+            3.8023333293411103
+          ],
+          "rgba8_texture_code": [
+            91.77544615384616,
+            151.77544615384616,
+            169.44910769230768,
+            3.0
+          ]
+        },
+        {
+          "speed": 9.6,
+          "pointwise_code": [
+            95.66666670555553,
+            155.00000003333332,
+            164.33333326111116,
+            3.3333333277777815
+          ],
+          "rgba8_texture_code": [
+            95.54615384615383,
+            154.54615384615383,
+            163.36153846153852,
+            3.0
+          ]
+        },
+        {
+          "speed": 9.7,
+          "pointwise_code": [
+            98.00000072499941,
+            157.00000033124974,
+            159.99999978125018,
+            3.0000001187499024
+          ],
+          "rgba8_texture_code": [
+            104.21538461538427,
+            159.60769230769213,
+            157.42307692307705,
+            4.030769230769181
+          ]
+        },
+        {
+          "speed": 9.7237,
+          "pointwise_code": [
+            106.59125059076109,
+            160.9253127699167,
+            157.4078123217531,
+            4.407187596762593
+          ],
+          "rgba8_texture_code": [
+            110.74929230769197,
+            162.874646153846,
+            155.08953846153858,
+            4.964184615384568
+          ]
+        },
+        {
+          "speed": 9.84,
+          "pointwise_code": [
+            148.74999993203107,
+            180.18749996894522,
+            144.68750002050785,
+            11.312499988867154
+          ],
+          "rgba8_texture_code": [
+            152.90153846153845,
+            182.17846153846153,
+            142.63846153846154,
+            11.816923076923075
+          ]
+        }
+      ]
+    }
+  }
+}
