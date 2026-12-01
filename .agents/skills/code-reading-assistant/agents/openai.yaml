@@ -1,0 +1,13 @@
+interface:
+  display_name: Code Reading Assistant
+  short_description: 沿业务主线理解源码：主逻辑、核心类、完整调用链与长函数逐步映射
+  default_prompt: 使用 $code-reading-assistant 阅读这段代码，先梳理主逻辑，再追踪核心类与完整调用链，最后把关键长函数的业务步骤对应到源码。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

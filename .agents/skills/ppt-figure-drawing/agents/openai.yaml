@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT-Figure-Drawing"
+  short_description: "AI 构图后用原生 PPT 绘制横向科研架构图，上图下数据，导出无损 PDF"
+  default_prompt: "使用 $ppt-figure-drawing 先构图再用原生 PPT 绘制横向架构图，突出我们的模块，明确输入输出；用新罗马字体和 9–10 pt 模块名，图内字号不超过正文，数据采用上图下数据，代码生成数据图素材，标题留给 PPT 编辑；按技能中的页面尺寸约定导出 PPTX 与无损 PDF。"

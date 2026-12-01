@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kernel Tutor"
+  short_description: "用 Triton 教程式讲解与实验，学习 GPU 算子、CUDA 并行和性能优化"
+  default_prompt: "使用 $kernel-tutor 带我学习当前算子：从数学与数据流讲到并行映射、kernel 实现、正确性验证和性能实验，按我的基础逐步推进。"

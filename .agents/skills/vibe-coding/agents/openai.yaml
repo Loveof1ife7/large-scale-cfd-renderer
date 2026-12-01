@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vibe Coding"
+  short_description: "明确文档职责与编程边界，让人把关核心流程和算法，让 Codex 封装工程辅助"
+  default_prompt: "使用 $vibe-coding 处理本次文档或编程任务：保持文档职责唯一、流程和核心算法白箱可读，并封装辅助实现。"

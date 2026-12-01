@@ -1,0 +1,3 @@
+interface:
+  display_name: "瀚海 A100 集群"
+  short_description: "通过本地 SSH 复用连接操作瀚海 A100 集群，管理代码、文件与 Slurm 作业"

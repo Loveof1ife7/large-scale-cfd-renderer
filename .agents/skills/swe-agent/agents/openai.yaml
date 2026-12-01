@@ -1,0 +1,3 @@
+interface:
+  display_name: "SWE Agent"
+  short_description: "Minimal software-engineering agent design"

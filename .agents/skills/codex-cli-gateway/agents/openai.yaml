@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex CLI Gateway"
+  short_description: "Run project agents through Codex CLI with proxy"
+  default_prompt: "Use $codex-cli-gateway to run this project agent through its gateway after loading ~/set_proxy.sh."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Writing"
+  short_description: "论文论证与章节叙事写作：当前支持引言的分析、提纲、改写和示例标注"
+  default_prompt: "使用 $paper-writing 梳理这篇论文 Introduction 的论证链，并按任务需要给出提纲、改写或逐段标注。"

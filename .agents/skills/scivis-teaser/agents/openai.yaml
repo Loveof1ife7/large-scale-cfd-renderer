@@ -1,0 +1,4 @@
+interface:
+  display_name: "SciVis Teaser"
+  short_description: "Design clear, polished scientific visualizations"
+  default_prompt: "Use $scivis-teaser to choose effective visual encodings and refine my scientific figure for clarity and publication quality."
